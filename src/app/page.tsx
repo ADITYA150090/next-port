@@ -2,7 +2,7 @@
 import Navbar from '@/components/navbar/Navbar'
 import React from 'react'
 import {TextScroll} from '@/components/ui/text-scroll'
-import FlipLink from '@/components/ui/text-effect-flipper'
+
 import MaskedDiv from "@/components/ui/masked-div"
 
 
@@ -34,7 +34,7 @@ const page = () => {
     I'm your Full Stack Developer👋
     </h1>
     <p className="text-2xl text-gray-100 leading-relaxed">
-    From designing beautiful interfaces to making sure everything runs smoothly behind the scenes, I've got you covered. Let's turn your ideas into interactive wonders that make waves online. With me by your side, your website will be more than just pixels"
+    From designing beautiful interfaces to making sure everything runs smoothly behind the scenes, Ive got you covered. Lets turn your ideas into interactive wonders that make waves online. With me by your side, your website will be more than just pixels
     </p>
     {/* Social Links */}
   <div className="flex gap-6 mt-5">
