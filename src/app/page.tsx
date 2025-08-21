@@ -31,7 +31,7 @@ const page = () => {
   {/* Right: Heading + Paragraph */}
   <div className="ml-5 flex-1">
     <h1 className="text-4xl font-bold text-white mb-4">
-    I'm your Full Stack Developer👋
+    I am your Full Stack Developer👋
     </h1>
     <p className="text-2xl text-gray-100 leading-relaxed">
     From designing beautiful interfaces to making sure everything runs smoothly behind the scenes, Ive got you covered. Lets turn your ideas into interactive wonders that make waves online. With me by your side, your website will be more than just pixels
